@@ -5,10 +5,10 @@
 
 <br/>
 
-![Profile Views](https://komarev.com/ghpvc/?username=YOUR_GITHUB_USERNAME&color=00f0ff&style=flat-square&label=PROFILE+VIEWS)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-00f0ff?style=flat-square&logo=linkedin&logoColor=white)](https://linkedin.com/in/YOUR_LINKEDIN)
-[![Instagram](https://img.shields.io/badge/Instagram-Clarix%20Studio-00f0ff?style=flat-square&logo=instagram&logoColor=white)](https://instagram.com/YOUR_HANDLE)
-[![Gmail](https://img.shields.io/badge/Email-Contact-00f0ff?style=flat-square&logo=gmail&logoColor=white)](mailto:YOUR_EMAIL)
+![Profile Views](https://komarev.com/ghpvc/?username=Arshath0708&color=00f0ff&style=flat-square&label=PROFILE+VIEWS)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-00f0ff?style=flat-square&logo=linkedin&logoColor=white)](www.linkedin.com/in/arshath0708)
+[![Instagram](https://img.shields.io/badge/Instagram-Clarix%20Studio-00f0ff?style=flat-square&logo=instagram&logoColor=white)](https://instagram.com/arshath0708)
+[![Gmail](https://img.shields.io/badge/Email-Contact-00f0ff?style=flat-square&logo=gmail&logoColor=white)](mailto:a.arshathabdulla@gmail.com)
 
 </div>
 
